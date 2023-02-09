@@ -1,4 +1,4 @@
 [Home](https://github.com/kerstinlovisa/ttalps/wiki)
 
 ### Introduction
-* [Setup on NAF](Framework-workflow)
+* [Setup on NAF](https://github.com/kerstinlovisa/ttalps/wiki/Setup-on-NAF)
