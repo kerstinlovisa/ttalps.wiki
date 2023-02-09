@@ -1,0 +1,1 @@
+In order to run on NAF, first make sure you can login to it - follow instructions [here](https://twiki.cern.ch/twiki/bin/viewauth/CMS/HamburgWikiComputingNAF).
