@@ -1,0 +1,1 @@
+Authors: Lovisa Rygaard, Jeremi Niedziela
