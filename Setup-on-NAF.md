@@ -49,12 +49,3 @@ install lhapdf6
 	* in `PATH_TO_MADGRAPH/Template/LO/Source/make_opts`  find line starting with `FFLAGS += $(GLOBAL_FLAG)` and add at the end (after a space) `-lstdc++`
 
 
-### HEPMC → ROOT installation
-
-Install hepmc2root:
-```
-git clone https://github.com/hbprosper/hepmc2root.git
-cd hepmc2root/bin/
-ln -s ../python/pnames.py .
-```
-
