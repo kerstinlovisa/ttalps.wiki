@@ -21,7 +21,7 @@ All MadGraph production tools are located in `PATH_TO_REPO/madgraph_production_t
 * open `run_production.py` and set:
     * `python_path` - path to the python3 executable within your Conda environment,
     * `mg_path` - path to the MadGraph executable,
-    * `hepmc_path` - path to `hepmc2root.py` script,
+    * `hepmc_path` - path to `hepmc2root.py` script within this repo (it's important to use the version from `external_tools/hepmc2root`, since it was modified to include up to 3 daughters),
     * `pythia_path` - location of the MadGraph installation of Pythia8 (change the beginning of the path to your MadGraph installation, the rest should be fine).
 
 
