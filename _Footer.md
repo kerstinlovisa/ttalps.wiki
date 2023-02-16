@@ -1,1 +1,1 @@
-Authors: Lovisa Rygaard, [Jeremi Niedziela](mailto:jeremi.niedziela@cern.ch)
+Authors: [Lovisa Rygaard](mailto:lovisa.rygaard@cern.ch), [Jeremi Niedziela](mailto:jeremi.niedziela@cern.ch)
