@@ -1,11 +1,11 @@
 Setup of virtual environment
 
 For running the code with all necessary libraries, run with python3 venv as: 
-
+```
 python3 -m venv env.
 source env/bin/activate
-Download libraries: pip install -r requirements.txt
-Deactivate deactive.
+pip install -r requirements.txt
+```
 
 ### Running Jupyter Notebooks on lxplus
 
@@ -32,4 +32,5 @@ To use Python virtual environment:
 source env/bin/activate
 ipython kernel install --user --name=${DISPLAY-NAME} 
 ```
+The you can choose your virtual environment kernel for your notebook.
 
