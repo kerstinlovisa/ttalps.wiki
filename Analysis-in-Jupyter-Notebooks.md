@@ -23,7 +23,7 @@ For VS code only first step is needed, then open browser under PORTS is VS code.
 
 
 ### Running Jupyter Notebooks on NAF
-More information on using Jupyter Notebook on NAF can be found here: https://confluence.desy.de/display/IS/Jupyter+on+NAF
+More information on using Jupyter Notebook on NAF can be found [here](https://confluence.desy.de/display/IS/Jupyter+on+NAF).
 
 DESY JupyterHub can be used in browser connected to NAF with a NAF account here:
 https://naf-jhub.desy.de/
