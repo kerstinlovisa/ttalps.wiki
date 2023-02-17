@@ -48,4 +48,11 @@ install lhapdf6
 	* in `PATH_TO_MADGRAPH/Template/LO/SubProcesses/makefile` find line starting with `LINKLIBS` and add at the end (after a space) `-lstdc++`
 	* in `PATH_TO_MADGRAPH/Template/LO/Source/make_opts`  find line starting with `FFLAGS += $(GLOBAL_FLAG)` and add at the end (after a space) `-lstdc++`
 
+### Newer CMake
+
+Add this line to your `~/.bash_profile`:
+
+```
+alias cmake='/cvmfs/sft.cern.ch/lcg/contrib/CMake/3.13.4/Linux-x86_64/bin/cmake'
+```
 
