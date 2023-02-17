@@ -1,8 +1,9 @@
 Setup of virtual environment
 
 For running the code with all necessary libraries, run with python3 venv as: 
-python3 -m venv {environment name}.
-Activate: source bin/activate
+
+python3 -m venv env.
+source env/bin/activate
 Download libraries: pip install -r requirements.txt
 Deactivate deactive.
 
@@ -25,5 +26,10 @@ For VS code only first step is needed, then open browser under PORTS is VS code.
 ### Running Jupyter Notebooks on NAF
 More information on using Jupyter Notebook on NAF can be found [here](https://confluence.desy.de/display/IS/Jupyter+on+NAF).
 
-DESY JupyterHub can be used in browser connected to NAF with a NAF account here:
-https://naf-jhub.desy.de/
+DESY JupyterHub can be used in browser connected to NAF with a NAF account [here](https://naf-jhub.desy.de/).
+To use Python virtual environment:
+```
+source env/bin/activate
+ipython kernel install --user --name=${DISPLAY-NAME} 
+```
+
