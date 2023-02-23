@@ -28,7 +28,8 @@ The first command will take a while, so be patient:
 conda create -c conda-forge --name tta root python=3.8
 conda activate tta
 conda install scipy
-conda install matplotlib
+pip install matplotlib
+pip install ckmutil
 ```
 
 ### MadGraph installation
