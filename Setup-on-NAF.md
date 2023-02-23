@@ -58,3 +58,13 @@ Add this line to your `~/.bash_profile`:
 alias cmake='/cvmfs/sft.cern.ch/lcg/contrib/CMake/3.13.4/Linux-x86_64/bin/cmake'
 ```
 
+### HEPMC2ROOT
+
+We will use a modified version of HEPMC2ROOT converter, rewritten in C++ and allowing to store an arbitrary number of daughters per vertex (100 by default). It is included in the repo, but we need to compile it:
+
+```
+cd path_to_repo/external_tools/hepmc2root/
+g++ hepmc2root.cpp -o hepmc2root `root-config --cflags` `root-config --libs`
+```
+
+
